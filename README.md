@@ -31,6 +31,16 @@ Follow the interactive menu prompts:
 5. Quit
 ```
 
+## Running Tests
+
+Run the unit tests with Python's built-in `unittest` module:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions automatically checks syntax and runs these tests on Python 3.10–3.13 for every push and pull request targeting `main`.
+
 ## Ideas to Extend
 
 - Filter expenses by month or category
